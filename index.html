@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laylo — SMM mutaxassis</title>
-<meta name="claude:search" content="Shaxsiy rezyume sayti: SMM mutaxassisining portfoliosi, Instagram loyihalari va natijalari. Har bir loyiha kartasi bosilganda tegishli Instagram sahifasini ochadi. Qizil-marjon rangli, telefon maketi va post rasmlari bilan bezatilgan portfolio sahifasi.">
+<meta name="claude:search" content="Shaxsiy rezyume sayti: SMM mutaxassisining portfoliosi, Instagram loyihalari, AI video ishlari va natijalari. Har bir loyiha kartasi bosilganda tegishli Instagram sahifasini ochadi. Qizil-marjon rangli, telefon maketi va post rasmlari bilan bezatilgan portfolio sahifasi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -104,8 +104,19 @@ nav .links a:hover{text-decoration:underline}
 
 .skills{background:var(--red2)}
 .skills h2{margin-bottom:32px}
-.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ai{background:#170c0b;color:#fff3ef}
+.ai .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+@media(max-width:820px){.ai .in{grid-template-columns:minmax(0,1fr)}}
+.ai .lead{color:#d9bfb9}
+.ai .badge{background:var(--red)}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.reels a{position:relative;display:block;border-radius:18px;overflow:hidden;transition:transform .25s}
+.reels a:hover{transform:translateY(-6px)}
+.reels img{width:100%;aspect-ratio:9/15;object-fit:cover}
+.reels a::after{content:"▶";position:absolute;inset:auto auto 12px 12px;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font-size:15px}
+.onno{display:flex;align-items:center;gap:12px;margin:0 0 26px;text-decoration:none}
+.onno small{display:block;color:#d9bfb9}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
 @media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr)}}
 .sk div{border-top:2px solid var(--red);padding-top:16px}
 .sk h3{font-size:18px;margin-bottom:8px}
@@ -126,6 +137,7 @@ footer small{display:block;margin-top:40px;opacity:.8}
   <div class="links">
     <a href="#hozir">Hozirgi loyihalar</a>
     <a href="#natija">Natija</a>
+    <a href="#ai">AI video</a>
     <a href="#tajriba">Tajriba</a>
     <a class="call" href="tel:+998946854900">Bog'lanish</a>
   </div>
@@ -151,7 +163,7 @@ footer small{display:block;margin-top:40px;opacity:.8}
           <div class="av"><span>L</span></div>
           <div class="st"><div><b>10+</b>loyiha</div><div><b>3</b>yil</div><div><b>40K</b>o'sish</div></div>
         </div>
-        <div class="bio"><b>Laylo · SMM</b><br>Kontent · Dizayn · Reels · O'sish</div>
+        <div class="bio"><b>Laylo · SMM</b><br>Kontent · Dizayn · Reels · AI video</div>
         <div class="g" id="pg"></div>
       </div></div>
       <div class="sticker s2"><b>2</b>hozirgi loyiha</div>
@@ -196,6 +208,26 @@ footer small{display:block;margin-top:40px;opacity:.8}
   </div>
 </section>
 
+<section class="band ai" id="ai">
+  <div class="in">
+    <div>
+      <span class="badge">Yangi yo'nalish</span>
+      <h2>AI bilan video yarataman</h2>
+      <p class="lead">Sun'iy intellekt yordamida mahsulotni realistik vizual va reels'ga aylantiraman: suratga olishsiz, studiyasiz — brend uchun premium kontent.</p>
+      <a class="onno" href="https://www.instagram.com/onno_editing/" target="_blank" rel="noopener">
+        <img class="lg" src="img/onno_logo.jpg" alt="ONNO logotipi">
+        <span><b>ONNO · AI editing club</b><small>@onno_editing · Instagram'da ko'rish ↗</small></span>
+      </a>
+      <div class="btns"><a class="btn w" href="https://www.instagram.com/share/FNiKYgeE2" target="_blank" rel="noopener">AI videoni ko'rish ▶</a></div>
+    </div>
+    <div class="reels">
+      <a href="https://www.instagram.com/share/FNiKYgeE2" target="_blank" rel="noopener" aria-label="AI videoni Instagram'da ko'rish"><img src="img/onno0.jpg" alt="AI video"></a>
+      <a href="https://www.instagram.com/onno_editing/reels/" target="_blank" rel="noopener" aria-label="ONNO reels"><img src="img/onno1.jpg" alt="AI video"></a>
+      <a href="https://www.instagram.com/onno_editing/reels/" target="_blank" rel="noopener" aria-label="ONNO reels"><img src="img/onno2.jpg" alt="AI video"></a>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="tajriba">
   <div class="in">
     <h2>Avvalgi loyihalar</h2>
@@ -211,6 +243,7 @@ footer small{display:block;margin-top:40px;opacity:.8}
       <div><h3>Strategiya</h3><p>Kontent-reja, rubrikalar, auditoriya tahlili va o'sish rejasi.</p></div>
       <div><h3>Dizayn</h3><p>Post, karusel va story dizayni brend uslubida.</p></div>
       <div><h3>Reels va video</h3><p>Ssenariy, suratga olish va montaj.</p></div>
+      <div><h3>AI video</h3><p>Sun'iy intellekt bilan realistik mahsulot vizuallari va reels.</p></div>
       <div><h3>Yuritish</h3><p>Matnlar, muntazam joylash va obunachilar bilan ishlash.</p></div>
     </div>
   </div>
