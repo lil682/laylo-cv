@@ -109,6 +109,9 @@ nav .links a:hover{text-decoration:underline}
 @media(max-width:820px){.ai .in{grid-template-columns:minmax(0,1fr)}}
 .ai .lead{color:#d9bfb9}
 .ai .badge{background:var(--red)}
+.vid{grid-column:1/-1;margin:0}
+.vid video{width:100%;aspect-ratio:16/9;border-radius:24px;background:#000;display:block}
+.vid figcaption{margin-top:10px;color:#d9bfb9;font-size:15px}
 .reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .reels a{position:relative;display:block;border-radius:18px;overflow:hidden;transition:transform .25s}
 .reels a:hover{transform:translateY(-6px)}
@@ -225,6 +228,10 @@ footer small{display:block;margin-top:40px;opacity:.8}
       <a href="https://www.instagram.com/onno_editing/reels/" target="_blank" rel="noopener" aria-label="ONNO reels"><img src="img/onno1.jpg" alt="AI video"></a>
       <a href="https://www.instagram.com/onno_editing/reels/" target="_blank" rel="noopener" aria-label="ONNO reels"><img src="img/onno2.jpg" alt="AI video"></a>
     </div>
+    <figure class="vid">
+      <video src="img/ai-video.mp4" poster="img/ai-poster.jpg" controls playsinline preload="none"></video>
+      <figcaption>To'liq AI yordamida yaratilgan reklama videosi — bosing va ko'ring.</figcaption>
+    </figure>
   </div>
 </section>
 
